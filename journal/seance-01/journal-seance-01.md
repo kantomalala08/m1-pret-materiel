@@ -18,8 +18,8 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 | Compétence | 1 | 2 | 3 | 4 |
 | :---- | :---- | :---- | :---- | :---- |
-| Structure d'une page HTML | ☐ | ☐ | ☐ | ☐ |
-| Formulaire HTML | ☐ | ☐ | ☐ | ☐ |
+| Structure d'une page HTML | ☐ | ☐ | x | ☐ |
+| Formulaire HTML | ☐ | x | ☐ | ☐ |
 | CSS (sélecteurs, boîte, priorité) | ☐ | ☐ | ☐ | ☐ |
 | Grille Bootstrap | ☐ | ☐ | ☐ | ☐ |
 | Tests responsive | ☐ | ☐ | ☐ | ☐ |
@@ -43,11 +43,11 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 1 : à quoi sert `meta viewport` ? Pourquoi séparer `thead` et `tbody` ?**
 
-> Réponse :
+> Réponse :La balise <meta name="viewport"> sert à adapter l'affichage d'une page HTML à la taille de l'écran de l'appareil utilisé (ordinateur, tablette ou téléphone).On separe `thead` et `tbody`parce qu'on sait immédiatement quelle partie du tableau décrit les colonnes et quelle partie contient les informations.
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-> Réponse :
+> Réponse : `id` sert a identifier un label à un champ avec for="nom" et `name` donne un nom à une donnée qui sera envoyée au serveur lorsqu'on soumet un formulaire. Le `name` servira au php
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 
@@ -63,21 +63,24 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 - **Partie / niveau** :  
 - **Essai seul avant le prompt** (durée, résultat) :  
-- **Prompt envoyé** :  
-- **Réponse retenue** (résumé) :  
+- **Prompt envoyé** :  à quoi sert la balise `meta viewport` ?
+- **Réponse retenue** (résumé) : Explication de chaque propriété
+ name="viewport" : indique que la balise configure la zone d'affichage de la page.
+ width=device-width : adapte la largeur de la page à la largeur de l'écran de l'appareil.
+initial-scale=1.0 : définit le zoom initial à 100 %.
 - **Réponse rejetée ou modifiée**, avec la raison :  
 - **Vérification effectuée** (documentation, test dans le navigateur, validateur) :  
-- **Apprentissage** (une phrase, avec vos mots) :
+- **Apprentissage** (une phrase, avec vos mots) : La balise <meta name="viewport"> sert à adapter l'affichage d'une page HTML à la taille de l'écran de l'appareil utilisé (ordinateur, tablette ou téléphone).
 
 ### Échange n° 2
 
 - **Partie / niveau** :  
-- **Essai seul avant le prompt** :  
-- **Prompt envoyé** :  
-- **Réponse retenue** :  
+- **Essai seul avant le prompt** : séparer thead et tbody car je pense que on peut scroller le body sans bouger le head apres
+- **Prompt envoyé** :  Pourquoi séparer thead et tbody 
+- **Réponse retenue** :  on sépare les deux pour rendre le code HTML mieux organisé et plus facile à comprendre.
 - **Réponse rejetée ou modifiée** :  
 - **Vérification effectuée** :  
-- **Apprentissage** :
+- **Apprentissage** :Parce qu'on sait immédiatement quelle partie du tableau décrit les colonnes et quelle partie contient les informations.
 
 *(Dupliquez le bloc autant de fois que nécessaire.)*
 
